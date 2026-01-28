@@ -1,0 +1,9 @@
+source ~/mac/.tokens
+PATH=$PATH:~/mac/bin
+PATH=$PATH:~/go/bin
+export GOPRIVATE=git.i.mercedes-benz.com,*.oneapi-project.net
+export GOPATH=$HOME/go
+shd() {
+magick "$1" \( +clone -background black -shadow 20x20+0+16 \) +swap -background none -layers merge +repage -bordercolor none -border 1 "${1%.*}_sh.png"
+rm -f "$1"
+}

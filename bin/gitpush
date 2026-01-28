@@ -1,0 +1,5 @@
+git status
+git pull
+git add -A
+git commit -m "`echo $@`"
+git push 

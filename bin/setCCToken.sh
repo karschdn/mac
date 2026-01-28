@@ -1,0 +1,1 @@
+export CC_AUTH=`echo -n "$CC_TOKEN_CLIENTID_PRODUCTION:$CC_TOKEN_CLIENTSECRET_PRODUCTION" | base64 -w 0`; export CC_TOKEN=`curl -k -X POST https://sso.daimler.com/as/token.oauth2 -H "Authorization: Basic $CC_AUTH" -H 'content-type: application/x-www-form-urlencoded' -d 'grant_type=client_credentials' -s | jq -r '.access_token'`
